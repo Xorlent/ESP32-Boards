@@ -1,3 +1,4 @@
 ### Fab Notes
 1. This board stackup is based on [Oshpark's 2-layer HHDC](https://docs.oshpark.com/services/two-layer-hhdc/)
-2. Capacitor C5, C6 are optional
+2. Capacitor C5, C6 are optional and generally not required
+3. C11, C12, Y1 are only required if you need a high accuracy real-time clock source
